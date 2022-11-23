@@ -5,4 +5,6 @@ The frames on the left are based on the paper prototype. They should give an ide
 
 To help you understand the details for each page, we added a few guidelines and hints that are annotated as comments.
 
+Please keep in mind that our sprint is not over yet and that there may still be changes due to requests by the PO. 
+
 [Figma File](https://www.figma.com/file/SYfkZtLuZtmFyUEwq2Cgv3/Untitled?node-id=0%3A1)

@@ -55,6 +55,8 @@ de:
   greeting: 'Hallo, %{name}!'
 ```
 
+There is special support for [Pluralization](https://guides.rubyonrails.org/i18n.html#pluralization)
+
 ## Naming conventions
 
 The YAML files allow for hierarchical identifiers like `'views.landing_page.title'`.

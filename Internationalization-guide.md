@@ -1,4 +1,4 @@
-# Internationalization (Draft page)
+# Internationalization
 
 We use [I18n](https://guides.rubyonrails.org/i18n.html) to make our service available in German and English. The locale is determined in `ApplicationController` from the browser preferences and defaults to `en`.
 

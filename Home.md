@@ -3,3 +3,5 @@ Welcome to the bookkeeper-portal-blue wiki!
 [[Models]]
 
 [[Design Guide]]
+
+[[Internationalization Guide]]

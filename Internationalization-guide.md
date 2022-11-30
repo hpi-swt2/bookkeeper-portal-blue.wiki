@@ -24,7 +24,7 @@ and in German
 
 `t` is a helper for the function `I18n.t` or `I18n.translate` in views. `'hello_world'` is a unique identifier that represents the text with both translations.
 
-These translations are defined in [`app/locales`](/hpi-swt2/bookkeeper-portal-blue/tree/dev/app/locales) as YAML files like so:
+These translations are defined in [`config/locales`](/hpi-swt2/bookkeeper-portal-blue/tree/dev/config/locales) as YAML files like so:
 
 `en.yml`:
 ```yml

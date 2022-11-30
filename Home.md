@@ -5,3 +5,5 @@ Welcome to the bookkeeper-portal-blue wiki!
 [[Design Guide]]
 
 [[Internationalization Guide]]
+
+[[Search]]

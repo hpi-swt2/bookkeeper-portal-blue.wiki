@@ -1,7 +1,7 @@
 The notifications system consists of the `Notification` base class and specific classes for each type of notification,
 such as the `LendRequestNotification`.
 
-# Possible Implementations of Inheritance
+# Possible implementations of inheritance
 
 To accomplish a kind of inheritance, rails has built-in support for Single Table Inheritance (STI):
 All data of subclasses is stored inside a single large table. All columns that aren't needed
@@ -11,7 +11,7 @@ Instead of STI, Multiple Table Inheritance (MTI) can be used: Each subclass has 
 for storing custom data. There is one additional table for the base class, which contains
 information necessary to link to the table of the concrete subclass.
 
-# Current Implementation
+# Current implementation
 
 To reduce column bloat, the current design uses MTI over STI. As rails doesn't have built-in support for MTI,
 an [external gem] has to be used. It adds the concept of one model _acting as_ another model.

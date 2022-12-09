@@ -24,7 +24,7 @@ Although there is no subclass relationship between the base model and any of the
 one can still treat an instance of a specific model as an instance of the base model and vice versa.
 I. e. one can call all methods defined on `Notification` on an instance of `LendRequestNotification`
 and one can call all methods defined on `LendRequstNotification` on an instance of `Notification`,
-provided the instance really corresponds to an instance of the former class.
+provided the instance really corresponds to an instance of the specific class.
 
 If needed, instances of the base class and the specific classes can be converted into one another.
 The method `specific` converts instances of the base model into instances of the specific model

@@ -7,3 +7,5 @@ Welcome to the bookkeeper-portal-blue wiki!
 [[Internationalization Guide]]
 
 [[Search]]
+
+[[Audit Events for Items]]

@@ -8,4 +8,4 @@ Welcome to the bookkeeper-portal-blue wiki!
 
 [[Search]]
 
-[[Audit Events for Items]]
+[[Audit Events for Items and Statistics]]

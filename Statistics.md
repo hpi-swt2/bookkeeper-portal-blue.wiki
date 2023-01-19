@@ -20,5 +20,5 @@ $$
 
 It can be used by calling `helpers.statistics_item_popularity`.
 
-ATTENTION: This feature is not merged into `dev` yet! See [feature branch](https://github.com/hpi-swt2/bookkeeper-portal-blue/tree/feature/ap-248-item-popularity).
+**ATTENTION: This feature is not merged into `dev` yet! See [feature branch](https://github.com/hpi-swt2/bookkeeper-portal-blue/tree/feature/ap-248-item-popularity).**
 

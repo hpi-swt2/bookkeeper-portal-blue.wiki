@@ -9,3 +9,5 @@ Welcome to the bookkeeper-portal-blue wiki!
 [[Search]]
 
 [[Audit Events for Items and Statistics]]
+
+[[Statistics]]

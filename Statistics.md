@@ -10,7 +10,7 @@ The item popularity is a measure for the popularity of an item (obviously). It c
 * the amount of people on the waitlist ( $w$ )
   * While the first two components reflect the past, the length of the waitlist represents the current popularity.
 * the age of the item ( $a$ )
-  * The age normalizes the first to values.
+  * The age normalizes the first two values.
 
 The item popularity is computed by this formula:
 

@@ -21,6 +21,3 @@ $$
 All factors in the numerator are increased by $1$ so that the popularity can not drop to zero if one factor is zero.
 
 It can be used by calling `helpers.statistics_item_popularity`.
-
-**ATTENTION: This feature is not merged into `dev` yet! See [feature branch](https://github.com/hpi-swt2/bookkeeper-portal-blue/tree/feature/ap-248-item-popularity).**
-

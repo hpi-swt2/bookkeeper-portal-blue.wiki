@@ -2,6 +2,7 @@
 This page gives an overview of the statistics implemented in `app/helpers/statistics_helper.rb`. They can be used in the controllers with `helper.FUNCTION_NAME`.
 
 # Item popularity
+## Definition
 The item popularity ( $p$ ) is a measure for the popularity of an item (obviously). It consists of the following values:
 * the total number the item was lent ( $n$ )
   * This reflects how popular the item was in the past.
@@ -20,4 +21,10 @@ $$
 
 All factors in the numerator are increased by $1$ so that the popularity can not drop to zero if one factor is zero.
 
+## Usage
 It can be used by calling `helpers.statistics_item_popularity`.
+
+## Sorting by popularity
+Lists of items can be sorted by calling `helpers.statistics_sort_items_by_popularity`. It takes an item list and returns the sorted item list. It takes an optional parameter `order` to specify the sort order by passing either `:asc` or `:desc`.
+
+**ATTENTION: This feature is not merged into `dev` yet. See [feature branch](https://github.com/hpi-swt2/bookkeeper-portal-blue/tree/feature/ap-249-item-list-popularity).**

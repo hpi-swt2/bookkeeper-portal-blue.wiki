@@ -26,5 +26,3 @@ It can be used by calling `helpers.statistics_item_popularity`.
 
 ## Sorting by popularity
 Lists of items can be sorted by calling `helpers.statistics_sort_items_by_popularity`. It takes an item list and returns the sorted item list. It takes an optional parameter `order` to specify the sort order by passing either `:asc` or `:desc`.
-
-**ATTENTION: This feature is not merged into `dev` yet. See [feature branch](https://github.com/hpi-swt2/bookkeeper-portal-blue/tree/feature/ap-249-item-list-popularity).**

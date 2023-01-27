@@ -11,3 +11,5 @@ Welcome to the bookkeeper-portal-blue wiki!
 [[Audit Events for Items and Statistics]]
 
 [[Statistics]]
+
+[[Lending Process Model]]
